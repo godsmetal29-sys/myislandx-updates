@@ -1,6 +1,6 @@
 {
-  "version": "0.33.4",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.4.exe",
-  "sha256": "cba664edf7c7b6e79469b85004caab9448af3f87ee176a326ace85acfb821cad",
-  "notes": "Pendant un appel : souris sur la pilule = boutons Attente et Raccrocher ; clic = l'île s'ouvre. Appel en attente affiché en orange avec sa durée."
+  "version": "0.33.5",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.5.exe",
+  "sha256": "b0835a61494057237a368cfeb93f7b86aebbfb2ea602dcd1c2a9dac6458804ee",
+  "notes": "Pendant un appel : bouton Reprendre quand l'appel est en attente, bouton Muet (micro rouge quand il est coupé), durée plus aérée."
 }
