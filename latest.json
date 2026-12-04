@@ -1,6 +1,6 @@
 {
-  "version": "0.33.5",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.5.exe",
-  "sha256": "b0835a61494057237a368cfeb93f7b86aebbfb2ea602dcd1c2a9dac6458804ee",
-  "notes": "Pendant un appel : bouton Reprendre quand l'appel est en attente, bouton Muet (micro rouge quand il est coupé), durée plus aérée."
+  "version": "0.33.6",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.6.exe",
+  "sha256": "d7a5ccfe2035cbe890ece44a2f0fefbe99aaa14df802ecf14155a5441a955743",
+  "notes": "Appel en attente : bouton Reprendre toujours là (l'île retient l'attente et retrouve le bouton même quand Dialpad le cache ou le renomme)."
 }
