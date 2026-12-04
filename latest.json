@@ -1,6 +1,6 @@
 {
-  "version": "0.33.3",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.3.exe",
-  "sha256": "ef2bb610afb305ab5e27c13e1fc77617a5044ae294f778911251b84e03f202dd",
-  "notes": "Appels Dialpad : l'île retrouve la nouvelle app Dialpad (nom souple, programme qui utilise le micro). Outils : tuiles Serveur et Projets."
+  "version": "0.33.4",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.4.exe",
+  "sha256": "cba664edf7c7b6e79469b85004caab9448af3f87ee176a326ace85acfb821cad",
+  "notes": "Pendant un appel : souris sur la pilule = boutons Attente et Raccrocher ; clic = l'île s'ouvre. Appel en attente affiché en orange avec sa durée."
 }
