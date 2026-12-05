@@ -1,6 +1,6 @@
 {
-  "version": "0.33.7",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.7.exe",
-  "sha256": "b80eed2e2512cfb177d9deb52512293aa7bd92cbe2613432e7e979975c4ceea3",
-  "notes": "Appel en attente : Reprendre cherche le bouton du moment dans Dialpad (Unhold, Resume, Reprendre…) et appuie dessus."
+  "version": "0.33.8",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.8.exe",
+  "sha256": "836a7342d14144167ab3c495c26fd5b3e025e0180693a3943b1f862ca5526231",
+  "notes": "Île au repos : la salutation affiche ton nom en entier."
 }
