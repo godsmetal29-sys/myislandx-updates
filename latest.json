@@ -1,6 +1,6 @@
 {
-  "version": "0.34.0",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.34.0.exe",
-  "sha256": "2bffeb0ace9438bf7ac14d6f938a9da4406d67b95ec976f2f84a5cde6dcf0f71",
-  "notes": "Temps d'écran : nouveau bloc Écran (total du jour, comparaison avec hier, temps par app et par site, heures de la journée), dans le Bilan et au repos. Halo musique : lueur de la couleur de la pochette autour de l'île pendant la lecture."
+  "version": "0.35.0",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.35.0.exe",
+  "sha256": "c380f454856cb7afabdda846c328c68f462cde81f0b859f74eea44eb1deb9cf4",
+  "notes": "Halo : le bord de l'île prend la couleur de ce qui se passe (musique, appel, booking, Claude, serveur en panne). Réglages redessinés façon iPhone, sans violet."
 }
