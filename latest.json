@@ -1,6 +1,6 @@
 {
-  "version": "0.35.0",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.35.0.exe",
-  "sha256": "c380f454856cb7afabdda846c328c68f462cde81f0b859f74eea44eb1deb9cf4",
-  "notes": "Halo : le bord de l'île prend la couleur de ce qui se passe (musique, appel, booking, Claude, serveur en panne). Réglages redessinés façon iPhone, sans violet."
+  "version": "0.36.0",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.36.0.exe",
+  "sha256": "fb5370c25dce3c7d81dcefc3eae057e77688da18e9307ea0a7ed449a4c0816f1",
+  "notes": "Animations plus vivantes (ouverture souple, fermeture rapide, chiffres qui défilent, boutons qui répondent, cascade, survol, éclat au chargeur) et sécurité renforcée de l'adresse locale de l'île"
 }
