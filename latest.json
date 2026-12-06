@@ -1,6 +1,6 @@
 {
-  "version": "0.33.8",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.33.8.exe",
-  "sha256": "836a7342d14144167ab3c495c26fd5b3e025e0180693a3943b1f862ca5526231",
-  "notes": "Île au repos : la salutation affiche ton nom en entier."
+  "version": "0.34.0",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.34.0.exe",
+  "sha256": "2bffeb0ace9438bf7ac14d6f938a9da4406d67b95ec976f2f84a5cde6dcf0f71",
+  "notes": "Temps d'écran : nouveau bloc Écran (total du jour, comparaison avec hier, temps par app et par site, heures de la journée), dans le Bilan et au repos. Halo musique : lueur de la couleur de la pochette autour de l'île pendant la lecture."
 }
