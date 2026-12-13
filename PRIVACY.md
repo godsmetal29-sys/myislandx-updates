@@ -1,6 +1,6 @@
 # Politique de confidentialité de MyIslandX
 
-*Dernière mise à jour : 12 décembre 2026*
+*Dernière mise à jour : 13 décembre 2026*
 
 MyIslandX est une application Windows qui affiche des informations en haut de l'écran (musique, notifications, prières, météo, agenda…).
 **Elle n'a pas de compte utilisateur, n'utilise aucun outil de publicité ni de statistiques, et ne vend aucune donnée.**
@@ -30,6 +30,7 @@ L'application lit, **sans jamais les envoyer** :
 | Google Agenda (connexion Google, si tu l'actives) | Ton jeton de connexion ; l'application lit tes événements et ajoute ceux que tu crées depuis l'île | Afficher et ajouter des événements. Le jeton est chiffré par Windows sur ton PC, jamais envoyé ailleurs. Tu peux te déconnecter à tout moment dans les réglages ou sur myaccount.google.com/permissions |
 | Microsoft Store | Géré par Microsoft | Achat de la version Pro, mises à jour |
 | LRCLIB (lrclib.net), seulement si tu allumes « Paroles » | Titre, artiste et durée du morceau affiché | Trouver les paroles synchronisées |
+| GitHub (github.com), seulement la 1re fois que tu ouvres « Écran du téléphone » | Rien de personnel : simple téléchargement de scrcpy | Récupérer l'outil officiel scrcpy (vérifié par empreinte) |
 
 Les horaires de prière sont calculés sur ton PC, sans connexion.
 La position vient de Windows (si tu l'autorises) ou de la ville que tu choisis.
@@ -46,5 +47,5 @@ Pour toute question : [ton adresse e-mail de contact].
 MyIslandX has no user account, no ads, no analytics and sells no data.
 Settings, tasks and logs stay on your PC in `%AppData%\MyIslandX`. Notifications, media, clipboard (memory only) and
 microphone/camera usage are read locally and never sent. Weather requests send an approximate location (~1 km) to MET Norway.
-Calendars are downloaded from the iCal links you provide. If you turn on Lyrics, the song title, artist and length are sent to LRCLIB (lrclib.net) to find synced lyrics. The Android companion app communicates only on your local network.
+Calendars are downloaded from the iCal links you provide. If you turn on Lyrics, the song title, artist and length are sent to LRCLIB (lrclib.net) to find synced lyrics. If you turn on Phone screen, the official scrcpy tool is downloaded once from GitHub (no personal data is sent); the phone screen itself stays on your PC and local network. The Android companion app communicates only on your local network.
 Contact: [your contact email].

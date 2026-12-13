@@ -1,6 +1,6 @@
 {
-  "version": "0.37.0",
-  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.37.0.exe",
-  "sha256": "f68c5c767e3b5ce0db9618ce28245474e089dc31fdf59d2e770457cae7eea825",
-  "notes": "Nouveautés à allumer dans Réglages (tout est éteint au départ) : Rappels en écrivant normalement (« rappeler Mme Haddad 16h »), Notes rapides, Applis (fermer une appli figée), Raccourci IA, Paroles de la musique, Mode discret (fine ligne / caché en plein écran), Aperçu avec Espace dans l'Explorateur, Conversion JPG / PDF / Réduire dans le Tiroir."
+  "version": "0.38.0",
+  "url": "https://raw.githubusercontent.com/godsmetal29-sys/myislandx-updates/main/MyIslandX-0.38.0.exe",
+  "sha256": "ce8a147c9bd790f28b5a7215c386bc20bc5268adf309a6bd00c674c7c8dc383d",
+  "notes": "Écran du téléphone (option, éteinte au départ, Réglages > Blocs > Nouveau) : voir et piloter ton téléphone Android sur le PC avec scrcpy. 5e bouton bleu dans la page Téléphone, outil officiel téléchargé et vérifié la première fois, guide en 3 étapes, Wi‑Fi après une séance par câble."
 }
